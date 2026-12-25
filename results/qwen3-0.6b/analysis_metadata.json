@@ -1,0 +1,94 @@
+{
+  "created_utc": "2026-12-25T17:22:45.833117+00:00",
+  "input_streams": "results/qwen3-0.6b/streams.jsonl",
+  "input_sha256": "d356772b9b8416dd4fac68c3266eddfe7ddf16e3ba2d0bbb98e946951fecfe7b",
+  "output_dir": "results/qwen3-0.6b",
+  "figures": [
+    "figures/budget_accuracy.png",
+    "figures/allocation_behavior.png"
+  ],
+  "config": {
+    "n_replicates": 25,
+    "seed": 2026,
+    "n_bootstrap": 1000,
+    "budget_fractions": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "table_fractions": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "budget_policies": [
+      "swing",
+      "entropy",
+      "margin",
+      "random"
+    ],
+    "adaptive_configs": [
+      {
+        "threshold": 0.6,
+        "min_votes": 2
+      },
+      {
+        "threshold": 0.75,
+        "min_votes": 2
+      },
+      {
+        "threshold": 0.9,
+        "min_votes": 2
+      },
+      {
+        "threshold": 1.0,
+        "min_votes": 2
+      },
+      {
+        "threshold": 0.6,
+        "min_votes": 3
+      },
+      {
+        "threshold": 0.75,
+        "min_votes": 3
+      },
+      {
+        "threshold": 0.9,
+        "min_votes": 3
+      },
+      {
+        "threshold": 1.0,
+        "min_votes": 3
+      }
+    ],
+    "prior_samples_per_problem": 2,
+    "dirichlet_alpha": 0.5
+  },
+  "totals": {
+    "problems": 110,
+    "benchmarks": {
+      "gsm8k": 50,
+      "procedural_math_v1": 60
+    }
+  }
+}

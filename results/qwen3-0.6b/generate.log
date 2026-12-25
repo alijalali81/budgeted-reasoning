@@ -1,0 +1,115 @@
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 3136.10it/s]
+[  1/110] gsm8k-0015  correct=5/8  tokens=2934  elapsed=39s  total_tokens=2934
+[  2/110] gsm8k-0035  correct=6/8  tokens=1272  elapsed=57s  total_tokens=4206
+[  3/110] gsm8k-0089  correct=3/8  tokens=1154  elapsed=75s  total_tokens=5360
+[  4/110] gsm8k-0099  correct=3/8  tokens=1694  elapsed=1259s  total_tokens=7054
+[  5/110] gsm8k-0147  correct=0/8  tokens=1766  elapsed=5159s  total_tokens=8820
+[  6/110] gsm8k-0161  correct=8/8  tokens=1831  elapsed=5950s  total_tokens=10651
+[  7/110] gsm8k-0162  correct=0/8  tokens=2647  elapsed=8328s  total_tokens=13298
+[  8/110] gsm8k-0171  correct=0/8  tokens=1365  elapsed=10997s  total_tokens=14663
+[  9/110] gsm8k-0183  correct=1/8  tokens=2689  elapsed=12112s  total_tokens=17352
+[ 10/110] gsm8k-0220  correct=8/8  tokens=679  elapsed=13084s  total_tokens=18031
+[ 11/110] gsm8k-0239  correct=8/8  tokens=2284  elapsed=15635s  total_tokens=20315
+[ 12/110] gsm8k-0240  correct=6/8  tokens=1875  elapsed=18326s  total_tokens=22190
+[ 13/110] gsm8k-0267  correct=0/8  tokens=1999  elapsed=22995s  total_tokens=24189
+[ 14/110] gsm8k-0382  correct=6/8  tokens=1443  elapsed=24954s  total_tokens=25632
+[ 15/110] gsm8k-0415  correct=3/8  tokens=2861  elapsed=29298s  total_tokens=28493
+[ 16/110] gsm8k-0440  correct=7/8  tokens=2290  elapsed=32956s  total_tokens=30783
+[ 17/110] gsm8k-0445  correct=5/8  tokens=2764  elapsed=36619s  total_tokens=33547
+[ 18/110] gsm8k-0480  correct=8/8  tokens=1273  elapsed=38498s  total_tokens=34820
+[ 19/110] gsm8k-0518  correct=8/8  tokens=1918  elapsed=42041s  total_tokens=36738
+[ 20/110] gsm8k-0563  correct=4/8  tokens=1445  elapsed=44007s  total_tokens=38183
+[ 21/110] gsm8k-0573  correct=8/8  tokens=1208  elapsed=46029s  total_tokens=39391
+[ 22/110] gsm8k-0589  correct=1/8  tokens=2159  elapsed=49970s  total_tokens=41550
+[ 23/110] gsm8k-0607  correct=0/8  tokens=1767  elapsed=53030s  total_tokens=43317
+[ 24/110] gsm8k-0650  correct=7/8  tokens=2507  elapsed=56750s  total_tokens=45824
+[ 25/110] gsm8k-0655  correct=1/8  tokens=1060  elapsed=58855s  total_tokens=46884
+[ 26/110] gsm8k-0667  correct=7/8  tokens=932  elapsed=60840s  total_tokens=47816
+[ 27/110] gsm8k-0699  correct=8/8  tokens=1120  elapsed=62088s  total_tokens=48936
+[ 28/110] gsm8k-0702  correct=7/8  tokens=2433  elapsed=65701s  total_tokens=51369
+[ 29/110] gsm8k-0752  correct=0/8  tokens=1283  elapsed=67663s  total_tokens=52652
+[ 30/110] gsm8k-0792  correct=8/8  tokens=1169  elapsed=69380s  total_tokens=53821
+[ 31/110] gsm8k-0856  correct=8/8  tokens=1564  elapsed=70266s  total_tokens=55385
+[ 32/110] gsm8k-0859  correct=6/8  tokens=1643  elapsed=70427s  total_tokens=57028
+[ 33/110] gsm8k-0868  correct=6/8  tokens=1468  elapsed=70442s  total_tokens=58496
+[ 34/110] gsm8k-0880  correct=8/8  tokens=1845  elapsed=70639s  total_tokens=60341
+[ 35/110] gsm8k-0891  correct=7/8  tokens=2270  elapsed=71651s  total_tokens=62611
+[ 36/110] gsm8k-0922  correct=0/8  tokens=662  elapsed=71738s  total_tokens=63273
+[ 37/110] gsm8k-0965  correct=0/8  tokens=2211  elapsed=74003s  total_tokens=65484
+[ 38/110] gsm8k-1045  correct=8/8  tokens=1473  elapsed=75090s  total_tokens=66957
+[ 39/110] gsm8k-1071  correct=0/8  tokens=1647  elapsed=75120s  total_tokens=68604
+[ 40/110] gsm8k-1079  correct=6/8  tokens=2299  elapsed=75163s  total_tokens=70903
+[ 41/110] gsm8k-1095  correct=8/8  tokens=2079  elapsed=75193s  total_tokens=72982
+[ 42/110] gsm8k-1136  correct=7/8  tokens=1272  elapsed=75211s  total_tokens=74254
+[ 43/110] gsm8k-1160  correct=6/8  tokens=1465  elapsed=75231s  total_tokens=75719
+[ 44/110] gsm8k-1166  correct=0/8  tokens=2765  elapsed=75260s  total_tokens=78484
+[ 45/110] gsm8k-1192  correct=2/8  tokens=1580  elapsed=75278s  total_tokens=80064
+[ 46/110] gsm8k-1244  correct=0/8  tokens=1973  elapsed=75301s  total_tokens=82037
+[ 47/110] gsm8k-1278  correct=7/8  tokens=1071  elapsed=75312s  total_tokens=83108
+[ 48/110] gsm8k-1282  correct=7/8  tokens=1844  elapsed=75339s  total_tokens=84952
+[ 49/110] gsm8k-1283  correct=3/8  tokens=1628  elapsed=75362s  total_tokens=86580
+[ 50/110] gsm8k-1298  correct=3/8  tokens=1485  elapsed=75384s  total_tokens=88065
+[ 51/110] proc-shopping-01  correct=8/8  tokens=1214  elapsed=75402s  total_tokens=89279
+[ 52/110] proc-shopping-02  correct=8/8  tokens=1710  elapsed=75425s  total_tokens=90989
+[ 53/110] proc-shopping-03  correct=8/8  tokens=1491  elapsed=75448s  total_tokens=92480
+[ 54/110] proc-shopping-04  correct=8/8  tokens=1594  elapsed=75471s  total_tokens=94074
+[ 55/110] proc-shopping-05  correct=8/8  tokens=1320  elapsed=75489s  total_tokens=95394
+[ 56/110] proc-shopping-06  correct=8/8  tokens=1620  elapsed=75510s  total_tokens=97014
+[ 57/110] proc-shopping-07  correct=8/8  tokens=1211  elapsed=75528s  total_tokens=98225
+[ 58/110] proc-shopping-08  correct=8/8  tokens=1574  elapsed=75549s  total_tokens=99799
+[ 59/110] proc-shopping-09  correct=8/8  tokens=1012  elapsed=75561s  total_tokens=100811
+[ 60/110] proc-shopping-10  correct=8/8  tokens=1495  elapsed=75576s  total_tokens=102306
+[ 61/110] proc-rate-01  correct=8/8  tokens=889  elapsed=75585s  total_tokens=103195
+[ 62/110] proc-rate-02  correct=3/8  tokens=2251  elapsed=75606s  total_tokens=105446
+[ 63/110] proc-rate-03  correct=8/8  tokens=876  elapsed=75615s  total_tokens=106322
+[ 64/110] proc-rate-04  correct=3/8  tokens=2173  elapsed=75636s  total_tokens=108495
+[ 65/110] proc-rate-05  correct=8/8  tokens=852  elapsed=75645s  total_tokens=109347
+[ 66/110] proc-rate-06  correct=4/8  tokens=2141  elapsed=75666s  total_tokens=111488
+[ 67/110] proc-rate-07  correct=8/8  tokens=948  elapsed=75676s  total_tokens=112436
+[ 68/110] proc-rate-08  correct=7/8  tokens=2079  elapsed=75694s  total_tokens=114515
+[ 69/110] proc-rate-09  correct=8/8  tokens=923  elapsed=75704s  total_tokens=115438
+[ 70/110] proc-rate-10  correct=6/8  tokens=2176  elapsed=75725s  total_tokens=117614
+[ 71/110] proc-linear-01  correct=4/8  tokens=1449  elapsed=75742s  total_tokens=119063
+[ 72/110] proc-linear-02  correct=4/8  tokens=2179  elapsed=75770s  total_tokens=121242
+[ 73/110] proc-linear-03  correct=4/8  tokens=1273  elapsed=75787s  total_tokens=122515
+[ 74/110] proc-linear-04  correct=6/8  tokens=1838  elapsed=75809s  total_tokens=124353
+[ 75/110] proc-linear-05  correct=7/8  tokens=1585  elapsed=75825s  total_tokens=125938
+[ 76/110] proc-linear-06  correct=4/8  tokens=2190  elapsed=75849s  total_tokens=128128
+[ 77/110] proc-linear-07  correct=5/8  tokens=1271  elapsed=75859s  total_tokens=129399
+[ 78/110] proc-linear-08  correct=7/8  tokens=1972  elapsed=75879s  total_tokens=131371
+[ 79/110] proc-linear-09  correct=5/8  tokens=1377  elapsed=75893s  total_tokens=132748
+[ 80/110] proc-linear-10  correct=6/8  tokens=2185  elapsed=75914s  total_tokens=134933
+[ 81/110] proc-percent-01  correct=8/8  tokens=1022  elapsed=75924s  total_tokens=135955
+[ 82/110] proc-percent-02  correct=8/8  tokens=1527  elapsed=75939s  total_tokens=137482
+[ 83/110] proc-percent-03  correct=8/8  tokens=984  elapsed=75947s  total_tokens=138466
+[ 84/110] proc-percent-04  correct=8/8  tokens=1363  elapsed=75960s  total_tokens=139829
+[ 85/110] proc-percent-05  correct=8/8  tokens=945  elapsed=75969s  total_tokens=140774
+[ 86/110] proc-percent-06  correct=5/8  tokens=1526  elapsed=75982s  total_tokens=142300
+[ 87/110] proc-percent-07  correct=8/8  tokens=978  elapsed=75991s  total_tokens=143278
+[ 88/110] proc-percent-08  correct=8/8  tokens=1619  elapsed=76004s  total_tokens=144897
+[ 89/110] proc-percent-09  correct=8/8  tokens=1041  elapsed=76012s  total_tokens=145938
+[ 90/110] proc-percent-10  correct=8/8  tokens=1440  elapsed=76025s  total_tokens=147378
+[ 91/110] proc-remainder-01  correct=2/8  tokens=2985  elapsed=76048s  total_tokens=150363
+[ 92/110] proc-remainder-02  correct=7/8  tokens=2606  elapsed=76071s  total_tokens=152969
+[ 93/110] proc-remainder-03  correct=5/8  tokens=2824  elapsed=76096s  total_tokens=155793
+[ 94/110] proc-remainder-04  correct=2/8  tokens=3042  elapsed=76121s  total_tokens=158835
+[ 95/110] proc-remainder-05  correct=3/8  tokens=3066  elapsed=76148s  total_tokens=161901
+[ 96/110] proc-remainder-06  correct=8/8  tokens=1700  elapsed=76167s  total_tokens=163601
+[ 97/110] proc-remainder-07  correct=8/8  tokens=1127  elapsed=76178s  total_tokens=164728
+[ 98/110] proc-remainder-08  correct=3/8  tokens=2880  elapsed=76209s  total_tokens=167608
+[ 99/110] proc-remainder-09  correct=8/8  tokens=1414  elapsed=76230s  total_tokens=169022
+[100/110] proc-remainder-10  correct=8/8  tokens=1473  elapsed=76249s  total_tokens=170495
+[101/110] proc-sequence-01  correct=8/8  tokens=1395  elapsed=76269s  total_tokens=171890
+[102/110] proc-sequence-02  correct=6/8  tokens=2123  elapsed=76296s  total_tokens=174013
+[103/110] proc-sequence-03  correct=8/8  tokens=1219  elapsed=76309s  total_tokens=175232
+[104/110] proc-sequence-04  correct=8/8  tokens=1954  elapsed=76328s  total_tokens=177186
+[105/110] proc-sequence-05  correct=8/8  tokens=1355  elapsed=76342s  total_tokens=178541
+[106/110] proc-sequence-06  correct=8/8  tokens=2141  elapsed=76365s  total_tokens=180682
+[107/110] proc-sequence-07  correct=8/8  tokens=1271  elapsed=76381s  total_tokens=181953
+[108/110] proc-sequence-08  correct=6/8  tokens=2147  elapsed=76404s  total_tokens=184100
+[109/110] proc-sequence-09  correct=8/8  tokens=1299  elapsed=76417s  total_tokens=185399
+[110/110] proc-sequence-10  correct=7/8  tokens=2117  elapsed=76436s  total_tokens=187516
+Generated 110 problem(s) this run; file now has 110 problems, 880 samples, 187516 completion tokens.
+Streams:  results/qwen3-0.6b/streams.jsonl
+Metadata: results/qwen3-0.6b/run_metadata.json
+Elapsed:  76440.2s this run

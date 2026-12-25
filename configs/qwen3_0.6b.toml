@@ -1,0 +1,18 @@
+# Generation configuration for the reference experiment in results/qwen3-0.6b/.
+# Unknown keys are rejected by the CLI.
+
+[model]
+id = "Qwen/Qwen3-0.6B"
+device = "auto"   # hf backend: auto -> mps, then cuda, then cpu
+dtype = "auto"    # hf backend: bfloat16 on mps/cuda, float32 on cpu
+
+[generation]
+backend = "auto"  # auto -> mlx on Apple silicon when installed, otherwise hf
+num_samples = 8
+max_new_tokens = 384
+temperature = 0.7
+top_p = 0.8
+top_k = 20
+seed = 2026
+enable_thinking = false
+prompt_version = "math-cot-boxed-v1"

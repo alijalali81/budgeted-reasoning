@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Local scratch and partial runs
+*.partial.jsonl
+*.tmp
+.DS_Store
+
+# Editor / OS
+.idea/
+.vscode/

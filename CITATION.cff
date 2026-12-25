@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this codebase or its benchmark artifacts, please cite it."
+title: "Budgeted Reasoning: A Testbed for Allocating Inference-Time Compute to LLM Reasoning"
+type: software
+authors:
+  - family-names: Jalali
+    given-names: Ali
+year: 2026
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/alijalali81/budgeted-reasoning"
+keywords:
+  - llm-reasoning
+  - test-time-compute
+  - self-consistency
+  - inference-time-scaling
+  - evaluation

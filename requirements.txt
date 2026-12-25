@@ -1,0 +1,12 @@
+# Full analysis + Hugging Face generation environment.
+# Analysis only (fast, no torch):  pip install -e ".[analysis]"
+# Apple-silicon MLX backend:       pip install -e ".[mlx]"
+tomli>=2.0; python_version < "3.11"
+numpy>=1.26
+matplotlib>=3.8
+torch>=2.4
+transformers>=4.51,<5
+accelerate>=1.0
+huggingface_hub>=0.30
+safetensors>=0.4
+sentencepiece>=0.2

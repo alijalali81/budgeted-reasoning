@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "budgeted-reasoning"
+version = "0.1.0"
+description = "A reproducible testbed for allocating inference-time compute to LLM reasoning."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ali Jalali" }]
+keywords = [
+    "llm",
+    "reasoning",
+    "test-time-compute",
+    "inference-time-scaling",
+    "self-consistency",
+    "evaluation",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    'tomli>=2.0; python_version < "3.11"',
+]
+
+[project.optional-dependencies]
+analysis = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+]
+hf = [
+    "torch>=2.4",
+    "transformers>=4.51,<5",
+    "accelerate>=1.0",
+    "huggingface_hub>=0.30",
+    "safetensors>=0.4",
+    "sentencepiece>=0.2",
+]
+mlx = [
+    "mlx-lm>=0.28",
+]
+dev = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "torch>=2.4",
+    "transformers>=4.51,<5",
+    "accelerate>=1.0",
+    "huggingface_hub>=0.30",
+    "safetensors>=0.4",
+    "sentencepiece>=0.2",
+]
+
+[project.scripts]
+budgeted-reasoning = "budgeted_reasoning.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

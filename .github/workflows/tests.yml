@@ -1,0 +1,56 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install package and analysis dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -e ".[analysis]"
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Compile check
+        run: python -m compileall -q src scripts
+
+  benchmark-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install analysis dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -e ".[analysis]"
+      - name: Regenerate the procedural benchmark and compare checksums
+        run: |
+          python -m budgeted_reasoning.cli generate-benchmark --output /tmp/procedural_math_v1.jsonl
+          cmp /tmp/procedural_math_v1.jsonl benchmarks/procedural_math_v1.jsonl
+      - name: Verify committed streams satisfy the schema
+        run: |
+          python - <<'PY'
+          from budgeted_reasoning.streams import load_streams
+          streams = load_streams("results/qwen3-0.6b/streams.jsonl")
+          counts = {}
+          for stream in streams:
+              counts[stream.benchmark] = counts.get(stream.benchmark, 0) + 1
+          assert counts == {"gsm8k": 50, "procedural_math_v1": 60}, counts
+          print(f"Validated {len(streams)} stream records")
+          PY
